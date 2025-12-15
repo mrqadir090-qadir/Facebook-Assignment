@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+.header {
+  width: 100%;
+  height: 60px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 5px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f0f2f5;
+  padding: 8px 12px;
+  border-radius: 25px;
+  gap: 10px;
+  min-width: 40px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.search-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.center-icon svg,
+.header-center .icon-users,
+.header-center .icon-monitor-play,
+.header-center .icon-store,
+.header-center .icon-gamepad {
+  width: 26px;
+  height: 26px;
+  color: #65676b;
+  cursor: pointer;
+}
+abbr {
+  text-decoration: none;
+}
+
+.header-center abbr:hover div,
+.header-center abbr:hover svg {
+  color: #1877f2;
+}
+
+.header-center abbr:hover {
+  padding-bottom: 6px;
+  border-bottom: 3px solid #1877f2;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.circle,
+.header-right .icon-grip {
+  background: #f0f2f5;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.circle:hover,
+.header-right .icon-grip:hover {
+  background: #e4e6eb;
+}
+
+.circle i {
+  font-size: 20px;
+  color: #050505;
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.circle,
+.header-right .icon-grip {
+  width: 34px;
+  height: 34px;
+}
+
+.profile {
+  width: 34px;
+  height: 34px;
+}
+main {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.main-left {
+  width: 25%;
+  padding: 10px 0;
+  height: 100vh;
+  overflow-y: auto;
+  background: transparent;
+}
+
+.main-left div {
+  margin-bottom: 6px;
+}
+.main-left img {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+}
+
+.main-left a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #050505;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.main-left a:hover {
+  background: #e4e6eb;
+}
+
+.main-left::-webkit-scrollbar {
+  width: 8px;
+}
+
+.main-left::-webkit-scrollbar-thumb {
+  background: #bcc0c4;
+  border-radius: 10px;
+}
+
+.main-left::-webkit-scrollbar-track {
+  background: transparent;
+}
+.main-center {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 50%;
+  background-color: #ddd;
+}
+.center-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  margin-top: 20px;
+  height: 120px;
+  width: 580px;
+  padding: 12px 16px 10px;
+  background-color: white;
+  border-radius: 10px;
+}
+.center-top div {
+  display: flex;
+  flex-direction: row;
+  /* justify-content: space-between; */
+}
+.center-top img {
+  border-radius: 50%;
+  /* margin: 6px; */
+}
+.center-top input {
+  width: 510px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 30px;
+  background-color: #efefef;
+  border: none;
+  margin-left: 8px;
+  text-align: start;
+}
+
+.header-icon {
+  border-top: 1px solid rgb(207, 205, 205);
+  margin: 6px 0 0 0;
+  padding: 10px 0 0 0;
+  /* position: absolute;
+  bottom: 10px; */
+}
+.header-icon a {
+  width: 190px;
+  height: 40px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.main-right {
+  width: 25%;
+  background-color: #1877f2;
+}
+@media (max-width: 1100px) {
+  .search-box input {
+    display: none;
+  }
+  .search-box {
+    width: 20px;
+  }
+  .main-left {
+    display: none;
+  }
+  .main-center {
+    width: 75%;
+  }
+}
+
+@media (max-width: 900px) {
+  .header-center {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Hide center icons */
+  .header-center {
+    display: none;
+  }
+  .main-right {
+    display: none;
+  }
+  .main-center {
+    width: 100%;
+  }
+  .search-box input {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 0 8px;
+  }
+}
